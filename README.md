@@ -2,7 +2,7 @@
 
 # Ivann Ribeiro Sampaio
 
-**Suporte técnico N2 · Infraestrutura, redes e telefonia IP**
+**Especialista em telefonia · Asterisk, FreePBX e infraestrutura**
 
 ![Asterisk](https://img.shields.io/badge/Asterisk-12474F?style=flat-square&logo=asterisk&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-12474F?style=flat-square&logo=linux&logoColor=white)
@@ -15,7 +15,7 @@
 
 </div>
 
-Trabalho com tecnologia desde 2006. Hoje sou analista de suporte N2 na [Habilis](https://www.linkedin.com/company/habilis-sistemas), cuidando da plataforma omnichannel AtenderBem: atendimento, CRM, tickets e telefonia.
+Trabalho com tecnologia desde 2006. Hoje sou especialista em telefonia na [Habilis](https://www.linkedin.com/company/habilis-sistemas), responsável pela telefonia da plataforma omnichannel AtenderBem: troncos SIP, rotas, URAs, filas e ramais WebRTC.
 
 Meu terreno é a telefonia IP e a infraestrutura que a sustenta: Asterisk, FreePBX e IncrediblePBX de um lado; Linux, Active Directory, pfSense e Docker do outro. Os projetos abaixo nasceram de necessidade de operação e foram publicados para não ficarem presos em um servidor só.
 
